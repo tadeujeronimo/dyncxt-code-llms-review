@@ -43,7 +43,7 @@ The review synthesizes evidence on how dynamic context management affects the fu
 
 ## Data extraction
 
-Data extraction was assisted by a generative AI tool. The resulting records cite the page and section of each source and were manually verified against the source papers.
+Data extraction was assisted by a generative AI tool, and the resulting records were manually verified against the source papers.
 
 ## Protocol
 
