@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1328 531" width="1328" height="531" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+  <rect width="1328" height="531" fill="#FFFFFF"/>
+
+  <!-- Panel 1: review process -->
+  <rect x="16" y="16" width="400" height="499" rx="14" fill="#F2F6FB" stroke="#1F3A5F" stroke-width="3"/>
+  <path d="M16 30 a14 14 0 0 1 14 -14 h372 a14 14 0 0 1 14 14 v42 h-400 z" fill="#1F3A5F"/>
+  <text x="216" y="54" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">Review process</text>
+
+  <text x="216" y="120" font-size="36" font-weight="700" fill="#1F3A5F" text-anchor="middle">4 databases</text>
+  <text x="216" y="152" font-size="24" fill="#333333" text-anchor="middle">IEEE Xplore, ACM DL,</text>
+  <text x="216" y="180" font-size="24" fill="#333333" text-anchor="middle">Scopus, Web of Science</text>
+  <path d="M200 194 h32 l-16 22 z" fill="#1F3A5F"/>
+
+  <text x="216" y="276" font-size="64" font-weight="700" fill="#1F3A5F" text-anchor="middle">605</text>
+  <text x="216" y="308" font-size="28" fill="#333333" text-anchor="middle">records identified</text>
+  <path d="M200 322 h32 l-16 22 z" fill="#1F3A5F"/>
+
+  <text x="216" y="416" font-size="72" font-weight="700" fill="#1B6E3C" text-anchor="middle">26</text>
+  <text x="216" y="450" font-size="30" font-weight="700" fill="#333333" text-anchor="middle">studies included</text>
+  <text x="216" y="486" font-size="28" fill="#333333" text-anchor="middle">2024–2026</text>
+
+  <!-- arrow 1→2 -->
+  <path d="M420 250 l24 16 l-24 16 z" fill="#1F3A5F"/>
+
+  <!-- Panel 2: paradigms -->
+  <rect x="446" y="16" width="430" height="499" rx="14" fill="#F2F6FB" stroke="#1F3A5F" stroke-width="3"/>
+  <path d="M446 30 a14 14 0 0 1 14 -14 h402 a14 14 0 0 1 14 14 v42 h-430 z" fill="#1F3A5F"/>
+  <text x="661" y="54" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">Three paradigms</text>
+  <text x="661" y="104" font-size="24" fill="#333333" text-anchor="middle">number of studies (of 26)</text>
+
+  <!-- Agentic memory 11 -->
+  <text x="468" y="144" font-size="30" font-weight="700" fill="#1F3A5F">Agentic memory</text>
+  <rect x="468" y="156" width="300" height="46" rx="6" fill="#1F6FB5"/>
+  <text x="484" y="191" font-size="34" font-weight="700" fill="#FFFFFF">11</text>
+  <text x="780" y="191" font-size="26" fill="#333333">42.3%</text>
+  <text x="468" y="230" font-size="23" fill="#333333">history, traces, multiple agents</text>
+
+  <!-- Structured RAG 10 -->
+  <text x="468" y="272" font-size="30" font-weight="700" fill="#1F3A5F">Structured RAG</text>
+  <rect x="468" y="284" width="273" height="46" rx="6" fill="#1B6E3C"/>
+  <text x="484" y="319" font-size="34" font-weight="700" fill="#FFFFFF">10</text>
+  <text x="753" y="319" font-size="26" fill="#333333">38.5%</text>
+  <text x="468" y="358" font-size="23" fill="#333333">ASTs, call graphs, IDE information</text>
+
+  <!-- Pruning 5 -->
+  <text x="468" y="402" font-size="30" font-weight="700" fill="#1F3A5F">Pruning / optimization</text>
+  <rect x="468" y="414" width="136" height="46" rx="6" fill="#C25E00"/>
+  <text x="484" y="449" font-size="34" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="616" y="449" font-size="26" fill="#333333">19.2%</text>
+  <text x="468" y="482" font-size="23" fill="#333333">select, order and trim context</text>
+
+  <!-- arrow 2→3 -->
+  <path d="M880 250 l24 16 l-24 16 z" fill="#1F3A5F"/>
+
+  <!-- Panel 3: findings -->
+  <rect x="906" y="16" width="406" height="499" rx="14" fill="#F2F6FB" stroke="#1F3A5F" stroke-width="3"/>
+  <path d="M906 30 a14 14 0 0 1 14 -14 h378 a14 14 0 0 1 14 14 v42 h-406 z" fill="#1F3A5F"/>
+  <text x="1109" y="54" font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">Main findings</text>
+
+  <!-- finding 1 -->
+  <circle cx="946" cy="130" r="25" fill="#1B6E3C"/>
+  <path d="M934 130 l9 10 l16 -19" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="988" y="124" font-size="27" fill="#222222">Structured, up-to-date</text>
+  <text x="988" y="156" font-size="27" fill="#222222">context favors</text>
+  <text x="988" y="188" font-size="27" font-weight="700" fill="#1B6E3C">functional correctness</text>
+
+  <!-- finding 2 -->
+  <circle cx="946" cy="262" r="25" fill="#1B6E3C"/>
+  <path d="M934 262 l9 10 l16 -19" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="988" y="256" font-size="27" fill="#222222">Selective context cuts</text>
+  <text x="988" y="288" font-size="27" fill="#222222">token use with little</text>
+  <text x="988" y="320" font-size="27" font-weight="700" fill="#1B6E3C">loss of effectiveness</text>
+
+  <!-- finding 3 -->
+  <path d="M946 372 l28 48 h-56 z" fill="#C25E00" stroke="#C25E00" stroke-width="6" stroke-linejoin="round"/>
+  <text x="946" y="412" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="988" y="388" font-size="27" fill="#222222">Structural quality</text>
+  <text x="988" y="420" font-size="27" fill="#222222">rarely reported (6 of 26);</text>
+  <text x="988" y="452" font-size="27" font-weight="700" fill="#C25E00">no ISO/IEC 25010</text>
+  <text x="988" y="484" font-size="27" font-weight="700" fill="#C25E00">or 5055 measures</text>
+</svg>
