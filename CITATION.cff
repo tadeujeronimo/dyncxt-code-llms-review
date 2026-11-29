@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+type: dataset
+title: "DynCxt-Code-LLMs-Review: Replication package for the literature review on dynamic context management in large language models for code at the repository level"
+authors:
+  - given-names: Tadeu
+    family-names: dos Santos Jerônimo
+    orcid: "https://orcid.org/0009-0006-1796-5716"
+    affiliation: "Federal University of Ceará (UFC)"
+  - given-names: Alanna Maria Machado
+    family-names: Alves Paiva
+    orcid: "https://orcid.org/0009-0005-1469-8053"
+    affiliation: "Federal University of Ceará (UFC)"
+  - given-names: Evilasio
+    family-names: Costa Junior
+    orcid: "https://orcid.org/0000-0002-0281-2964"
+    affiliation: "Federal University of Ceará (UFC)"
+  - given-names: Fischer Jônatas
+    family-names: Ferreira
+    orcid: "https://orcid.org/0000-0002-3643-8720"
+    affiliation: "Federal University of Itajubá (UNIFEI)"
+  - given-names: Rhuan
+    family-names: da Silva Nunes
+    orcid: "https://orcid.org/0009-0001-2625-8937"
+    affiliation: "Federal University of Ceará (UFC)"
+  - given-names: José Cláudio
+    family-names: do Nascimento
+    orcid: "https://orcid.org/0000-0002-4897-5750"
+    affiliation: "Federal University of Ceará (UFC)"
+repository-code: "https://github.com/tadeujeronimo/dyncxt-code-llms-review"
+license: CC-BY-4.0
+keywords:
+  - large language models
+  - dynamic context management
+  - repository-level code generation
+  - functional correctness
+  - structural code quality
+  - literature review

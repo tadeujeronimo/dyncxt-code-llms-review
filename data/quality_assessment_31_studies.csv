@@ -1,0 +1,32 @@
+ID,Study,Title,Database,BibTeX key,QA1 Reproducibility,QA2 Soundness and scope,QA3 Biases and stability,QA4 Functional correctness,QA5 Quality and efficiency,Total score (0.0-5.0),Rigor class,Final decision
+S1,Blinn et al. (2024),Statically Contextualizing Large Language Models with Typed Holes,ACM Digital Library,Blinn2024,1,1,0.5,1,1,4.5,High,Included in final corpus
+S2,Cao et al. (2024),JavaBench: A Benchmark of Object-Oriented Code Generation for Evaluating Large Language Models,ACM Digital Library,Cao2024,1,1,1,1,1,5.0,High,Included in final corpus
+S3,Zhao et al. (2024),Enhancing Automated Program Repair with Solution Design,ACM Digital Library,ZhaoASE2024,1,1,0.5,0,0.5,3.0,Medium,Included in final corpus
+S4,Aggarwal et al. (2025),DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal,Scopus,Aggarwal2025,1,1,0.5,1,1,4.5,High,Included in final corpus
+S5,Behrang et al. (2025),DR.FIX: Automatically Fixing Data Races at Industry Scale,ACM Digital Library,Behrang2025,1,0.5,0.5,1,1,4.0,High,Included in final corpus
+S6,Bellur et al. (2025),"Together We Are Better: LLM, IDE and Semantic Embedding to Assist Move Method Refactoring",IEEE Xplore,Bellur2025,1,0.5,0.5,0.5,1,3.5,Medium,Included in final corpus
+S7,Ibrahimzada et al. (2025),AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation,ACM Digital Library,Ibrahimzada2025,1,0.5,0.5,1,1,4.0,High,Included in final corpus
+S8,Ma et al. (2025),SWE-GPT: A Process-Centric Language Model for Automated Software Improvement,ACM Digital Library,Ma2025,1,0.5,1,1,0.5,4.0,High,Included in final corpus
+S9,Yusuf et al. (2025),Beyond More Context: How Granularity and Order Drive Code Completion Quality,IEEE Xplore,Yusuf2025,1,0.5,0.5,0.5,0.5,3.0,Medium,Included in final corpus
+S10,Abdinabiev et al. (2026),Utilizing Dynamic Context and Static Analysis for Agent-Based Automated Program Repair,IEEE Xplore,Abdinabiev2026,0.5,0.5,0.5,1,0.5,3.0,Medium,Included in final corpus
+S11,Cao and Li (2026),From Tool Traces to Strategy Banks: Mining Failure Signatures for Budgeted Repository-Level Code Repair,ACM Digital Library,Cao2026,1,1,1,1,1,5.0,High,Included in final corpus
+S12,Feng et al. (2026),Dependency-Guided Repository-Level C-to-Rust Translation with Reinforcement Alignment,ACM Digital Library,Feng2026,1,0.5,0.5,1,0.5,3.5,Medium,Included in final corpus
+S13,Gu et al. (2026),What to Retrieve for Effective Retrieval-Augmented Code Generation? An Empirical Study and Beyond,ACM Digital Library,Gu2026,0.5,1,1,1,0,3.5,Medium,Included in final corpus
+S14,Huang et al. (2026),TraceCoder: A Trace-Driven Multi-Agent Framework for Automated Debugging of LLM-Generated Code,ACM Digital Library,Huang2026,0.5,0.5,0.5,1,0.5,3.0,Medium,Included in final corpus
+S15,Le-Anh et al. (2026),Do Not Treat Code as Natural Language: Implications for Repository-Level Code Generation and Beyond,ACM Digital Library,LeAnh2026,1,0.5,0.5,1,1,4.0,High,Included in final corpus
+S16,Li et al. (2026),One Size Does Not Fit All: Revisiting Code Context Engineering for Repository-Level Code Generation,ACM Digital Library,LiContextEng2026,1,0.5,0.5,1,1,4.0,High,Included in final corpus
+S17,Li et al. (2026),RealBench: A Repo-Level Code Generation Benchmark Aligned with Real-World Software Development Practices,ACM Digital Library,LiRealBench2026,1,0.5,0.5,1,0.5,3.5,Medium,Included in final corpus
+S18,Li et al. (2026),RepoMod-Bench: A Benchmark for Code Repository Modernization via Implementation-Agnostic Testing,ACM Digital Library,LiRepoMod2026,1,0.5,0.5,1,0.5,3.5,Medium,Included in final corpus
+S19,Li et al. (2026),SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution,ACM Digital Library,LiSWEDebate2026,1,0.5,0.5,1,1,4.0,High,Included in final corpus
+S20,Liang et al. (2026),RepoFuse: A Dual-Context Approach to Repository-Level Code Completion at Industrial Scale,ACM Digital Library,LiangRepoFuse2026,1,0.5,0.5,0.5,1,3.5,Medium,Included in final corpus
+S21,Liu et al. (2026),RepoScope: Leveraging Call Chain-Aware Multi-View Context for Repository-Level Code Generation,ACM Digital Library,LiuRepoScope2026,1,1,0.5,1,0.5,4.0,High,Included in final corpus
+S22,Liu et al. (2026),STALL+: Boosting LLM-Based Repository-Level Code Completion with Static Analysis,ACM Digital Library,LiuSTALL2026,1,1,0.5,0.5,0.5,3.5,Medium,Included in final corpus
+S23,Puangjai and Sammapun (2026),Evaluating AI-Generated Code Quality across Prompting Strategies,IEEE Xplore,Puangjai2026,0.5,0.5,0.5,1,1,3.5,Medium,Included in final corpus
+S24,Tian et al. (2026),Agent-Based Ensemble Reasoning for Repository-Level Issue Resolution,ACM Digital Library,TianEnAgent2026,1,1,0.5,1,1,4.5,High,Included in final corpus
+S25,Zhang et al. (2026),SGAgent: Suggestion-Guided LLM-Based Multi-Agent Framework for Repository-Level Software Repair,ACM Digital Library,Zhang2026,1,0.5,0.5,1,0.5,3.5,Medium,Included in final corpus
+S26,Zhao et al. (2026),Towards Realistic Project-Level Code Generation via Multi-Agent Collaboration and Semantic Architecture Modeling,ACM Digital Library,ZhaoProjectGen2026,1,0.5,0.5,1,1,4.0,High,Included in final corpus
+D1,Gong et al. (2026),RepoMind: Enhancing Repository-Level Code Generation via LLM Reasoning over Structured Repository Documentation,ACM Digital Library,Gong2026,0,1,0.5,1,0,2.5,Below cutoff,Excluded (QA score < 3.0)
+D2,Lin et al. (2025),HapRepair: Learn to Repair OpenHarmony Apps,ACM Digital Library,LinHapRepair2025,1,0.5,0,0.5,0.5,2.5,Below cutoff,Excluded (QA score < 3.0)
+D3,Wang et al. (2025),RLCoder: Reinforcement Learning for Repository-Level Code Completion,ACM Digital Library,WangRLCoder2025,1,0.5,0.5,0.5,0,2.5,Below cutoff,Excluded (QA score < 3.0)
+D4,Yang et al. (2025b),A Deep Dive into Retrieval-Augmented Generation for Code Completion: Experience on WeChat,Scopus,YangWeChat2025,0,1,0.5,0,0.5,2.0,Below cutoff,Excluded (QA score < 3.0)
+D5,Rahman and Rahman (2025),Relative Positioning Based Code Chunking Method For Rich Context Retrieval In Repository Level Code Completion Task With Code Language Model,Web of Science,Rahman2025,0,0.5,0.5,0,0.5,1.5,Below cutoff,Excluded (QA score < 3.0)
