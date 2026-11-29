@@ -8,7 +8,7 @@ The review synthesizes evidence on how dynamic context management affects the fu
 
 ## PRISMA 2020 flow
 
-| Stage | Records |
+| Stage | Count |
 |---|---:|
 | Records identified (4 databases) | 605 |
 | Duplicates removed | 28 |
