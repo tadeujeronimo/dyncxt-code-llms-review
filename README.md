@@ -46,6 +46,10 @@ Data extraction was assisted by a generative AI tool. The resulting records cite
 
 The review protocol and the study selection were managed on the Parsifal platform. `protocol/protocol_parsifal.pdf` follows Parsifal's export structure (planning and conducting) and contains the objectives, research questions, eligibility criteria, and quality criteria.
 
+## How to cite
+
+Use the metadata in `CITATION.cff` (GitHub shows a "Cite this repository" button) or the Zenodo record: <https://doi.org/10.5281/zenodo.24641375>.
+
 ## License
 
 This package is distributed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) license.

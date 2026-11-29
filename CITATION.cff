@@ -29,6 +29,7 @@ authors:
     affiliation: "Federal University of Ceará (UFC)"
 repository-code: "https://github.com/tadeujeronimo/dyncxt-code-llms-review"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24641375
 keywords:
   - large language models
   - dynamic context management
